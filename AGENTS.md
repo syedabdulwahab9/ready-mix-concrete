@@ -39,3 +39,4 @@ use the editor.
 - Images and logos are real files in src/assets imported directly (no .asset.json CDN pointers), because the owner wants every image stored in the GitHub code.
 - The footer uses its own dark-background logo file (the header logo with its dark lettering turned white) with the logo-3d utility; the header logo stays the original with no effects, because the owner wants depth only on the dark footer.
 - The moving truck band (src/components/site/TruckBand.tsx) is an inline SVG animated with the truck-* utilities in src/styles.css, with a still fallback for reduced motion — no video or JS timers, so it stays light on every device.
+- Mix-design figures and supply terms shown with the quote details live in src/lib/site.ts (mixDesign, supplyTerms); no prices or rates are published, because the owner wants them kept off the site.

@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { ArrowRight, ArrowUpRight, MapPin } from "lucide-react";
 import fleet from "@/assets/fleet.jpg";
 import { PageHero, Eyebrow } from "@/components/site/PageHero";
-import { contact, locationUrl, mailHref, pageHead, telHref } from "@/lib/site";
+import { contact, locationUrl, mailHref, mixDesign, mixGrades, pageHead, supplyTerms, telHref } from "@/lib/site";
 
 export const Route = createFileRoute("/contact")({
   head: () => pageHead("Contact Us", "Contact Shree Rama Ready Mix Concrete for quotes, grade advice and delivery scheduling. Find our plant on Google Maps."),
@@ -63,6 +63,38 @@ function Contact() {
           <h2 className="mt-4 text-3xl font-bold text-primary">Keep these details ready</h2>
           <ul className="mt-6 grid gap-3">
             {checklist.map((c, i) => <li key={c} className="flex items-center gap-4"><span className="grid size-8 shrink-0 place-items-center rounded-full bg-primary text-sm font-bold text-primary-foreground">{i + 1}</span>{c}</li>)}
+          </ul>
+        </div>
+      </section>
+      <section className="container-x mt-16 grid gap-10 md:mt-20 lg:grid-cols-[1.6fr_1fr] lg:gap-14">
+        <div className="min-w-0">
+          <Eyebrow>What goes into your quote</Eyebrow>
+          <h2 className="mt-4 text-3xl font-bold text-primary">Our mix for each grade</h2>
+          <p className="mt-3 max-w-xl leading-[1.75] text-muted-foreground">Every quotation states the exact mix we supply. Quantities are in kilograms for one cubic metre of concrete.</p>
+          <div className="mt-6 overflow-x-auto rounded-2xl border border-border">
+            <table className="w-full min-w-[34rem] text-left text-sm">
+              <thead className="bg-primary text-primary-foreground">
+                <tr>
+                  <th scope="col" className="px-4 py-3 font-semibold">Material</th>
+                  {mixGrades.map((g) => <th key={g} scope="col" className="px-3 py-3 text-right font-semibold">{g}</th>)}
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-border">
+                {mixDesign.map((row) => (
+                  <tr key={row.material} className="odd:bg-muted/40">
+                    <th scope="row" className="px-4 py-3 font-medium text-primary">{row.material}</th>
+                    {row.values.map((v, i) => <td key={mixGrades[i]} className="px-3 py-3 text-right tabular-nums">{v}</td>)}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div className="card-soft self-start p-10">
+          <Eyebrow>Good to know</Eyebrow>
+          <h2 className="mt-4 text-2xl font-bold text-primary">Supply terms</h2>
+          <ul className="mt-6 grid gap-4">
+            {supplyTerms.map((t) => <li key={t} className="flex gap-3 leading-relaxed"><span className="mt-2 size-2 shrink-0 rounded-full bg-accent" />{t}</li>)}
           </ul>
         </div>
       </section>

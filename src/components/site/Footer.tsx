@@ -38,8 +38,8 @@ export function Footer() {
       </div>
       <div className="border-t border-primary-foreground/10">
         <div className="container-x flex flex-wrap justify-between gap-3 py-6 text-xs opacity-70">
-          <span>© {new Date().getFullYear()} Shree Rama Ready Mix Concrete. All rights reserved.</span>
           <span>GSTIN: {contact.gst}</span>
+          <span>© {new Date().getFullYear()} Shree Rama Ready Mix Concrete. All rights reserved.</span>
         </div>
       </div>
     </footer>
