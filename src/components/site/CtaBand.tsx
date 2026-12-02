@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 
-export function CtaBand() {
+export function CtaBand({ showProducts = true }: { showProducts?: boolean }) {
   return (
     <section className="container-x mt-24">
       <div className="relative overflow-hidden rounded-[2.5rem] bg-gradient-brand p-10 text-primary-foreground shadow-lift md:p-16">
@@ -13,7 +13,7 @@ export function CtaBand() {
           </div>
           <div className="flex flex-wrap gap-3">
             <Link to="/contact" className="btn btn-accent">Request a Quote <ArrowRight className="size-4" /></Link>
-            <Link to="/products" className="btn btn-ghost-light">View Products</Link>
+            {showProducts && <Link to="/products" className="btn btn-ghost-light">View Products</Link>}
           </div>
         </div>
       </div>

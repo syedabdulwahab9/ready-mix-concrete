@@ -36,7 +36,7 @@ function Projects() {
           </figure>
         ))}
       </section>
-      <CtaBand />
+      <CtaBand showProducts={false} />
     </>
   );
 }
