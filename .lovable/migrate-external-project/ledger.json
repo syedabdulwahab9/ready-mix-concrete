@@ -7,18 +7,25 @@
   "next_action": "none"
  },
  {
-  "capability": "images and logo: 10 in use copied byte-for-byte from the earlier published site",
+  "capability": "images and logo: stored as real files in src/assets (owner asked for images in the code)",
   "source": "precision-concrete-studio.lovable.app",
   "outcome": "migrate",
   "status": "verified",
   "next_action": "none"
  },
  {
-  "capability": "home hero photo (mixer_truck_silos.jpg) and footer logo",
-  "source": "repo pointers belong to another project and return 401; current files differ in size from the repo's (509788 vs 430455, 42424 vs 335972)",
+  "capability": "footer logo",
+  "source": "owner's uploaded logo (same as header logo)",
+  "outcome": "rebuilt as a light-lettering version for the dark footer",
+  "status": "verified",
+  "next_action": "none"
+ },
+ {
+  "capability": "home hero photo (mixer_truck_silos.jpg)",
+  "source": "repo pointer returns 401; current file differs in size (509788 vs 430455)",
   "outcome": "closest available version in place",
   "status": "pending",
-  "next_action": "owner uploads these two files"
+  "next_action": "owner uploads the photo file itself"
  },
  {
   "capability": "8 unused image pointers in the repo (6 never imported, plus concrete_plant_light_desktop/mobile)",

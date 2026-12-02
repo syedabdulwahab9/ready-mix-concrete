@@ -1,12 +1,12 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, ArrowUpRight, Clock, Gem, Handshake, Mail, MapPin, Phone, Quote } from "lucide-react";
-import heroBg from "@/assets/mixer_truck_silos.jpg.asset.json";
-import pour from "@/assets/pour.jpg.asset.json";
-import lab from "@/assets/lab.jpg.asset.json";
-import slab from "@/assets/slab.jpg.asset.json";
-import fleet from "@/assets/fleet.jpg.asset.json";
-import skyline from "@/assets/skyline.jpg.asset.json";
-import lightBg from "@/assets/light_background.jpg.asset.json";
+import heroBg from "@/assets/mixer_truck_silos.jpg";
+import pour from "@/assets/pour.jpg";
+import lab from "@/assets/lab.jpg";
+import slab from "@/assets/slab.jpg";
+import fleet from "@/assets/fleet.jpg";
+import skyline from "@/assets/skyline.jpg";
+import lightBg from "@/assets/light_background.jpg";
 import { Eyebrow } from "@/components/site/PageHero";
 import { TruckBand } from "@/components/site/TruckBand";
 import { contact, locationUrl, pageHead, mailHref, telHref } from "@/lib/site";
@@ -56,7 +56,7 @@ function Prose({ title, children }: { title: string; children: React.ReactNode }
 function LightSection({ children, className = "" }: { children: React.ReactNode; className?: string }) {
   return (
     <section className={`relative isolate overflow-hidden ${className}`}>
-      <img src={lightBg.url} alt="" loading="lazy" className="absolute inset-0 -z-10 h-full w-full object-cover" />
+      <img src={lightBg} alt="" loading="lazy" className="absolute inset-0 -z-10 h-full w-full object-cover" />
       <div className="absolute inset-0 -z-10 bg-background/70" />
       {children}
     </section>
@@ -78,7 +78,7 @@ function Index() {
           </div>
           <div className="lg:absolute lg:inset-y-0 lg:right-0 lg:w-[50%] lg:[clip-path:polygon(28%_0,100%_0,100%_100%,0_100%)]">
             <img
-              src={heroBg.url}
+              src={heroBg}
               alt="Shree Rama transit mixer truck in front of the cement silos at the batching plant"
               fetchPriority="high"
               width={1536}
@@ -108,7 +108,7 @@ function Index() {
             </div>
           </div>
           <img
-            src={heroBg.url}
+            src={heroBg}
             alt=""
             aria-hidden="true"
             width={1536}
@@ -159,8 +159,8 @@ function Index() {
       {/* Introduction */}
       <section className="container-x grid items-center gap-12 py-20 md:py-24 lg:grid-cols-2">
         <div className="grid grid-cols-2 gap-4">
-          <img src={pour.url} alt="Crew pouring concrete into a reinforced foundation" loading="lazy" className="aspect-[3/4] w-full rounded-[2rem] object-cover shadow-soft" />
-          <img src={lab.url} alt="Engineer testing concrete cubes" loading="lazy" className="mt-10 aspect-[3/4] w-full rounded-[2rem] object-cover shadow-soft" />
+          <img src={pour} alt="Crew pouring concrete into a reinforced foundation" loading="lazy" className="aspect-[3/4] w-full rounded-[2rem] object-cover shadow-soft" />
+          <img src={lab} alt="Engineer testing concrete cubes" loading="lazy" className="mt-10 aspect-[3/4] w-full rounded-[2rem] object-cover shadow-soft" />
         </div>
         <div>
           <Eyebrow>Company introduction</Eyebrow>
@@ -230,7 +230,7 @@ function Index() {
 
       {/* Products */}
       <section className="container-x grid items-center gap-12 py-20 md:py-24 lg:grid-cols-2">
-        <img src={slab.url} alt="Large commercial slab being finished" loading="lazy" className="aspect-[4/3] w-full rounded-[2.5rem] object-cover shadow-lift lg:order-2" />
+        <img src={slab} alt="Large commercial slab being finished" loading="lazy" className="aspect-[4/3] w-full rounded-[2.5rem] object-cover shadow-lift lg:order-2" />
         <div>
           <Eyebrow>Concrete products</Eyebrow>
           <h2 className="mt-4 text-[clamp(2rem,4.5vw,3rem)] font-bold leading-tight text-primary">A grade for every structure.</h2>
@@ -249,7 +249,7 @@ function Index() {
             <p className="leading-relaxed opacity-85">Our concrete stands in foundations, floor slabs, multi-storey frames and roads across the region. Each project has strengthened our experience in planning pours of every size and complexity.</p>
           </div>
           <div className="mt-12 grid grid-cols-2 gap-4 md:grid-cols-4">
-            {[{ i: slab.url, t: "Commercial slabs" }, { i: pour.url, t: "Foundations" }, { i: skyline.url, t: "High-rise frames" }, { i: fleet.url, t: "Large pours" }].map((g) => (
+            {[{ i: slab, t: "Commercial slabs" }, { i: pour, t: "Foundations" }, { i: skyline, t: "High-rise frames" }, { i: fleet, t: "Large pours" }].map((g) => (
               <figure key={g.t} className="group relative overflow-hidden rounded-[1.75rem]">
                 <img src={g.i} alt={g.t} loading="lazy" className="aspect-[3/4] w-full object-cover transition duration-500 group-hover:scale-105" />
                 <figcaption className="absolute inset-x-0 bottom-0 bg-linear-to-t from-primary/95 to-transparent p-4 font-display font-semibold md:p-5 md:text-lg">{g.t}</figcaption>
@@ -311,7 +311,7 @@ function Index() {
       {/* Quote + contact */}
       <section className="container-x pt-20 md:pt-24">
         <div className="relative isolate overflow-hidden rounded-[2.5rem] p-8 text-primary-foreground shadow-lift md:p-16">
-          <img src={skyline.url} alt="" loading="lazy" className="absolute inset-0 -z-10 h-full w-full object-cover" />
+          <img src={skyline} alt="" loading="lazy" className="absolute inset-0 -z-10 h-full w-full object-cover" />
           <div className="absolute inset-0 -z-10 bg-linear-to-r from-primary via-primary/90 to-primary/60" />
           <div className="grid gap-10 lg:grid-cols-[1.2fr_1fr] lg:items-center">
             <div>

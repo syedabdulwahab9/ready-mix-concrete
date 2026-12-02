@@ -1,9 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
-import hero from "@/assets/hero.jpg.asset.json";
-import pour from "@/assets/pour.jpg.asset.json";
-import lab from "@/assets/lab.jpg.asset.json";
-import slab from "@/assets/slab.jpg.asset.json";
-import fleet from "@/assets/fleet.jpg.asset.json";
+import hero from "@/assets/hero.jpg";
+import pour from "@/assets/pour.jpg";
+import lab from "@/assets/lab.jpg";
+import slab from "@/assets/slab.jpg";
+import fleet from "@/assets/fleet.jpg";
 import { PageHero } from "@/components/site/PageHero";
 import { CtaBand } from "@/components/site/CtaBand";
 import { pageHead } from "@/lib/site";
@@ -14,17 +14,17 @@ export const Route = createFileRoute("/projects")({
 });
 
 const items = [
-  { img: slab.url, t: "Commercial floor slabs", c: "Commercial", wide: true },
-  { img: pour.url, t: "Residential foundations", c: "Residential" },
-  { img: fleet.url, t: "Our transit mixer fleet", c: "Logistics" },
-  { img: lab.url, t: "Quality testing lab", c: "Quality", },
-  { img: hero.url, t: "Batching plant operations", c: "Plant", wide: true },
+  { img: slab, t: "Commercial floor slabs", c: "Commercial", wide: true },
+  { img: pour, t: "Residential foundations", c: "Residential" },
+  { img: fleet, t: "Our transit mixer fleet", c: "Logistics" },
+  { img: lab, t: "Quality testing lab", c: "Quality", },
+  { img: hero, t: "Batching plant operations", c: "Plant", wide: true },
 ];
 
 function Projects() {
   return (
     <>
-      <PageHero eyebrow="Projects" title="Concrete behind projects of every size." text="Representative images of the applications, plant and fleet behind our supply." image={slab.url} />
+      <PageHero eyebrow="Projects" title="Concrete behind projects of every size." text="Representative images of the applications, plant and fleet behind our supply." image={slab} />
       <section className="container-x grid gap-5 py-20 md:grid-cols-3">
         {items.map((it) => (
           <figure key={it.t} className={`group relative overflow-hidden rounded-[2rem] shadow-soft ${it.wide ? "md:col-span-2" : ""}`}>

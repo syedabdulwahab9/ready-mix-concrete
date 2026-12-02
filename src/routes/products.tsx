@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Check } from "lucide-react";
-import slab from "@/assets/slab.jpg.asset.json";
+import slab from "@/assets/slab.jpg";
 import { PageHero, Eyebrow } from "@/components/site/PageHero";
 import { CtaBand } from "@/components/site/CtaBand";
 import { grades, pageHead, services, specialties } from "@/lib/site";
@@ -15,7 +15,7 @@ const extras = ["Mix design to your structural specification", "Concrete pump su
 function Products() {
   return (
     <>
-      <PageHero eyebrow="Our Products" title="Engineered concrete for every application." text="Standard and high-strength grades, plus specialty mixes designed around your project's needs." image={slab.url} />
+      <PageHero eyebrow="Our Products" title="Engineered concrete for every application." text="Standard and high-strength grades, plus specialty mixes designed around your project's needs." image={slab} />
       <section className="container-x py-20">
         <Eyebrow>Concrete grades</Eyebrow>
         <h2 className="mt-4 text-4xl font-bold text-primary">Standard, high-strength & customised grades</h2>

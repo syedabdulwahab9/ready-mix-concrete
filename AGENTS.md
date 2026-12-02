@@ -36,5 +36,6 @@ use the editor.
 - Buttons use the btn/btn-* utilities in src/styles.css for one consistent style (softly rounded rectangle, flat, no glow or lift) — restyle there, not per page.
 - The home hero follows the owner's reference design: on lg+ the photo sits on the right clipped with a slanted edge (clip-path) beside the text; below lg the same image shows uncropped (object-contain, natural aspect) under the text, because the owner wants the full photo on phones. No dark shadows.
 - Headings use the --font-display token and body --font-sans (src/styles.css, loaded in __root.tsx) — change typefaces there only.
-- The footer uses its own dark-background logo asset with the logo-3d utility; the header logo stays the original with no effects, because the owner wants depth only on the dark footer.
+- Images and logos are real files in src/assets imported directly (no .asset.json CDN pointers), because the owner wants every image stored in the GitHub code.
+- The footer uses its own dark-background logo file (the header logo with its dark lettering turned white) with the logo-3d utility; the header logo stays the original with no effects, because the owner wants depth only on the dark footer.
 - The moving truck band (src/components/site/TruckBand.tsx) is an inline SVG animated with the truck-* utilities in src/styles.css, with a still fallback for reduced motion — no video or JS timers, so it stays light on every device.

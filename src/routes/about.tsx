@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Eye, Target } from "lucide-react";
-import fleet from "@/assets/fleet.jpg.asset.json";
-import hero from "@/assets/hero.jpg.asset.json";
+import fleet from "@/assets/fleet.jpg";
+import hero from "@/assets/hero.jpg";
 import { PageHero, Eyebrow } from "@/components/site/PageHero";
 import { CtaBand } from "@/components/site/CtaBand";
 import { pageHead } from "@/lib/site";
@@ -38,7 +38,7 @@ const facts = [
 function About() {
   return (
     <>
-      <PageHero eyebrow="About Us" title="Building stronger foundations, together." text="A ready-mix concrete company focused on consistent quality, careful planning and dependable delivery." image={fleet.url} />
+      <PageHero eyebrow="About Us" title="Building stronger foundations, together." text="A ready-mix concrete company focused on consistent quality, careful planning and dependable delivery." image={fleet} />
       <section className="container-x grid items-center gap-14 py-20 lg:grid-cols-2">
         <div>
           <Eyebrow>Who we are</Eyebrow>
@@ -46,7 +46,7 @@ function About() {
           <p className="mt-5 leading-relaxed text-muted-foreground">Shree Rama Ready Mix Concrete supplies engineered concrete for residential, commercial and infrastructure work. Our batching plant combines accurate weighing systems, quality raw materials and trained operators so that the concrete arriving on your site matches the mix design you approved.</p>
           <p className="mt-4 leading-relaxed text-muted-foreground">Ready-mix removes the uncertainty of site mixing — no storage of cement and aggregates, less labour, less wastage and a stronger, more uniform structure.</p>
         </div>
-        <img src={hero.url} alt="Shree Rama batching plant and mixer truck" loading="lazy" className="aspect-[4/3] w-full rounded-[2.5rem] object-cover shadow-lift" />
+        <img src={hero} alt="Shree Rama batching plant and mixer truck" loading="lazy" className="aspect-[4/3] w-full rounded-[2.5rem] object-cover shadow-lift" />
       </section>
       <section className="container-x grid gap-5 md:grid-cols-2">
         <div className="rounded-[2rem] bg-gradient-brand p-10 text-primary-foreground"><Target className="size-10 text-accent" /><h3 className="mt-4 text-2xl font-bold">Our Mission</h3><p className="mt-3 opacity-85">To deliver high-quality ready-mix concrete on time, every time, helping our customers build safer and longer-lasting structures.</p></div>

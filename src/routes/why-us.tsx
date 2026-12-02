@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
-import lab from "@/assets/lab.jpg.asset.json";
-import pour from "@/assets/pour.jpg.asset.json";
+import lab from "@/assets/lab.jpg";
+import pour from "@/assets/pour.jpg";
 import { PageHero, Eyebrow } from "@/components/site/PageHero";
 import { CtaBand } from "@/components/site/CtaBand";
 import { pageHead } from "@/lib/site";
@@ -23,14 +23,14 @@ const steps = ["Share your requirement", "Mix design & quote", "Schedule the pou
 function WhyUs() {
   return (
     <>
-      <PageHero eyebrow="Why Us" title="The reliable choice for stronger construction." text="Quality, precision and punctuality — the three things every pour depends on." image={pour.url} />
+      <PageHero eyebrow="Why Us" title="The reliable choice for stronger construction." text="Quality, precision and punctuality — the three things every pour depends on." image={pour} />
       <section className="container-x grid gap-10 py-20 md:grid-cols-2">
         {reasons.map(({ t, d }) => (
           <div key={t} className="border-l-2 border-accent pl-6"><h3 className="text-xl font-bold text-primary">{t}</h3><p className="mt-2 leading-relaxed text-muted-foreground">{d}</p></div>
         ))}
       </section>
       <section className="container-x grid items-center gap-14 lg:grid-cols-2">
-        <img src={lab.url} alt="Concrete cube compression test" loading="lazy" className="aspect-[4/3] w-full rounded-[2.5rem] object-cover shadow-lift" />
+        <img src={lab} alt="Concrete cube compression test" loading="lazy" className="aspect-[4/3] w-full rounded-[2.5rem] object-cover shadow-lift" />
         <div>
           <Eyebrow>How it works</Eyebrow>
           <h2 className="mt-4 text-4xl font-bold text-primary">Simple from order to pour</h2>

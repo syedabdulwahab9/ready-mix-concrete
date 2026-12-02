@@ -1,4 +1,4 @@
-import logo from "@/assets/shree-rama-navbar-logo.png.asset.json";
+import logo from "@/assets/shree-rama-navbar-logo.png";
 
 function Wheel({ cx }: { cx: number }) {
   return (
@@ -29,7 +29,7 @@ export function TruckBand() {
               <path d="M40 62q0-12 20-16l130-9q42 4 46 44-4 38-46 42L60 114q-20-4-20-16z" className="fill-card stroke-ink/25" strokeWidth={1.5} />
               <path d="M44 58q4-10 16-12l14-1v70l-14-1q-14-3-18-12z" className="fill-accent" />
               <path d="M200 37.5q12 2 20 8v72q-8 5-20 6.5z" className="fill-accent" />
-              <image href={logo.url} x={80} y={54} width={114} height={40.7} preserveAspectRatio="xMidYMid meet" />
+              <image href={logo} x={80} y={54} width={114} height={40.7} preserveAspectRatio="xMidYMid meet" />
             </g>
             {/* drum cradle and chassis */}
             <path d="M60 118 80 108h130l24 10z" className="fill-ink/85" />

@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ArrowRight, ArrowUpRight, MapPin } from "lucide-react";
-import fleet from "@/assets/fleet.jpg.asset.json";
+import fleet from "@/assets/fleet.jpg";
 import { PageHero, Eyebrow } from "@/components/site/PageHero";
 import { contact, locationUrl, mailHref, pageHead, telHref } from "@/lib/site";
 
@@ -17,7 +17,7 @@ const value = "grid grid-cols-[minmax(0,1fr)_auto] items-center gap-4 font-displ
 function Contact() {
   return (
     <>
-      <PageHero eyebrow="Contact Us" title="Let's plan your next pour." text="Reach out for a quote, grade advice or to schedule a delivery." image={fleet.url} />
+      <PageHero eyebrow="Contact Us" title="Let's plan your next pour." text="Reach out for a quote, grade advice or to schedule a delivery." image={fleet} />
       <section className="container-x grid gap-10 py-16 md:py-20 lg:grid-cols-[1fr_1.4fr] lg:gap-16">
         <div>
           <Eyebrow>Talk to us</Eyebrow>

@@ -1,11 +1,11 @@
 import { Link } from "@tanstack/react-router";
 import { ChevronRight } from "lucide-react";
-import lightBg from "@/assets/light_background.jpg.asset.json";
+import lightBg from "@/assets/light_background.jpg";
 
 export function PageHero({ eyebrow, title, text, image }: { eyebrow: string; title: string; text: string; image: string }) {
   return (
     <section className="relative isolate overflow-hidden">
-      <img src={lightBg.url} alt="" fetchPriority="high" className="absolute inset-0 -z-10 h-full w-full object-cover" />
+      <img src={lightBg} alt="" fetchPriority="high" className="absolute inset-0 -z-10 h-full w-full object-cover" />
       <div className="absolute inset-0 -z-10 bg-linear-to-r from-background via-background/85 to-background/40" />
       <div className="container-x grid items-center gap-10 py-14 md:py-20 lg:grid-cols-[1.1fr_1fr]">
         <div>
