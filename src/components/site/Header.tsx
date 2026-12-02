@@ -40,14 +40,14 @@ export function Header() {
 
       <div className={`fixed inset-0 z-50 xl:hidden ${open ? "pointer-events-auto" : "pointer-events-none"}`} aria-hidden={!open}>
         <div onClick={() => setOpen(false)} className={`absolute inset-0 bg-primary/25 transition-opacity duration-500 ${open ? "opacity-100" : "opacity-0"}`} />
-        <aside id="side-menu" role="dialog" aria-label="Menu" className={`absolute inset-y-0 right-0 flex w-[60%] max-w-md flex-col bg-card transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] sm:w-1/2 sm:rounded-l-[2.5rem] ${open ? "translate-x-0 shadow-lift" : "translate-x-full"}`}>
+        <aside id="side-menu" role="dialog" aria-label="Menu" className={`absolute inset-y-0 right-0 flex w-[70%] max-w-md flex-col bg-card transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] sm:rounded-l-[2.5rem] ${open ? "translate-x-0 shadow-lift" : "translate-x-full"}`}>
           <div className="flex items-center justify-between border-b border-border p-6">
             <img src={logo} alt="" className="h-11 w-auto" />
             <button aria-label="Close menu" onClick={() => setOpen(false)} className="grid size-11 place-items-center rounded-full border border-border transition hover:rotate-90 hover:bg-secondary"><X className="size-5" /></button>
           </div>
           <nav aria-label="Mobile" className="flex-1 overflow-y-auto p-6">
             <p className="mb-3 text-xs font-semibold uppercase tracking-[0.25em] text-muted-foreground">Menu</p>
-            <ul className="grid gap-1">
+            <ul className="grid gap-3">
               {navigation.map((n, i) => (
                 <li key={n.to} style={{ transitionDelay: open ? `${120 + i * 50}ms` : "0ms" }} className={`transition-all duration-500 ${open ? "translate-x-0 opacity-100" : "translate-x-8 opacity-0"}`}>
                   <Link to={n.to} onClick={() => setOpen(false)} className="flex items-center justify-between rounded-r-md border-l-2 px-3 py-2.5 font-display text-base transition-colors" inactiveProps={{ className: "border-transparent font-medium text-foreground/75 hover:bg-secondary/60 hover:text-primary" }} activeProps={{ className: "border-accent font-semibold text-primary" }} activeOptions={{ exact: true }}>
