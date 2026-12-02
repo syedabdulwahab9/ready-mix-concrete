@@ -62,7 +62,7 @@ function Products() {
           </ul>
         </div>
       </section>
-      <CtaBand />
+      <CtaBand showProducts={false} />
     </>
   );
 }
