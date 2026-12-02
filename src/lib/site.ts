@@ -5,6 +5,7 @@ export const contact = {
   phones: ["+91 95813 11155", "+91 95814 11155"],
   email: "sales@shreeramarmc.com",
   hours: "Mon – Sat, 8:00 AM – 7:00 PM",
+  gst: "36AEVFS4408K1ZD",
 };
 
 export const telHref = (phone: string) => `tel:${phone.replace(/\s/g, "")}`;
