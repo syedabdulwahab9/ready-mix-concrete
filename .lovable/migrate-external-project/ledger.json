@@ -1,7 +1,7 @@
 [
  {
-  "capability": "code (6 pages, layout, styles)",
-  "source": "github: sawahabsawaa-afk/rama-ready-mix-concrete",
+  "capability": "code (6 pages, layout, styles) - every file under src except image pointers is identical to the repo",
+  "source": "github: syedabdulwahab9/rama-ready-mix-concrete (commit 138b7fa)",
   "outcome": "migrate",
   "status": "verified",
   "next_action": "none"
@@ -14,14 +14,14 @@
   "next_action": "none"
  },
  {
-  "capability": "home hero photo and footer logo",
-  "source": "workspace project Shree Ram Ready Mix (repo's own files not downloadable; file sizes differ from the repo's)",
-  "outcome": "migrate closest available version",
+  "capability": "home hero photo (mixer_truck_silos.jpg) and footer logo",
+  "source": "repo pointers belong to another project and return 401; current files differ in size from the repo's (509788 vs 430455, 42424 vs 335972)",
+  "outcome": "closest available version in place",
   "status": "pending",
-  "next_action": "owner confirms these two match, or uploads the right files"
+  "next_action": "owner uploads these two files"
  },
  {
-  "capability": "6 unused image pointers in the repo",
+  "capability": "8 unused image pointers in the repo (6 never imported, plus concrete_plant_light_desktop/mobile)",
   "source": "repo src/assets",
   "outcome": "not copied (no page uses them; bytes not downloadable)",
   "status": "accepted",
@@ -44,9 +44,9 @@
  {
   "capability": "contact details",
   "source": "src/lib/site.ts",
-  "outcome": "migrate as-is (placeholder phone and email in the source)",
-  "status": "pending",
-  "next_action": "owner supplies real phone and email"
+  "outcome": "migrated: two phone numbers and email with tap-to-call and tap-to-mail links",
+  "status": "verified",
+  "next_action": "none (working hours are still a placeholder in the source)"
  },
  {
   "capability": "verification",
