@@ -1,0 +1,58 @@
+[
+ {
+  "capability": "code (6 pages, layout, styles)",
+  "source": "github: sawahabsawaa-afk/rama-ready-mix-concrete",
+  "outcome": "migrate",
+  "status": "verified",
+  "next_action": "none"
+ },
+ {
+  "capability": "images and logo: 10 in use copied byte-for-byte from the earlier published site",
+  "source": "precision-concrete-studio.lovable.app",
+  "outcome": "migrate",
+  "status": "verified",
+  "next_action": "none"
+ },
+ {
+  "capability": "home hero photo and footer logo",
+  "source": "workspace project Shree Ram Ready Mix (repo's own files not downloadable; file sizes differ from the repo's)",
+  "outcome": "migrate closest available version",
+  "status": "pending",
+  "next_action": "owner confirms these two match, or uploads the right files"
+ },
+ {
+  "capability": "6 unused image pointers in the repo",
+  "source": "repo src/assets",
+  "outcome": "not copied (no page uses them; bytes not downloadable)",
+  "status": "accepted",
+  "next_action": "none"
+ },
+ {
+  "capability": "schema, records, auth, authorization",
+  "source": "none detected",
+  "outcome": "absent",
+  "status": "verified",
+  "next_action": "none"
+ },
+ {
+  "capability": "external providers, webhooks, schedules, secrets",
+  "source": "none detected (Google Fonts, Google Maps link, mailto links only)",
+  "outcome": "preserve",
+  "status": "verified",
+  "next_action": "none"
+ },
+ {
+  "capability": "contact details",
+  "source": "src/lib/site.ts",
+  "outcome": "migrate as-is (placeholder phone and email in the source)",
+  "status": "pending",
+  "next_action": "owner supplies real phone and email"
+ },
+ {
+  "capability": "verification",
+  "source": "-",
+  "outcome": "build OK; all 6 pages opened in a browser at desktop width with no broken images or errors",
+  "status": "verified",
+  "next_action": "none"
+ }
+]
