@@ -160,7 +160,7 @@ function Index() {
       <section className="container-x grid items-center gap-12 py-20 md:py-24 lg:grid-cols-2">
         <div className="grid grid-cols-2 gap-4">
           <img src={pour} alt="Crew pouring concrete into a reinforced foundation" loading="lazy" className="aspect-[3/4] w-full rounded-[2rem] object-cover shadow-soft" />
-          <img src={lab} alt="Engineer testing concrete cubes" loading="lazy" className="mt-10 aspect-[3/4] w-full rounded-[2rem] object-cover shadow-soft" />
+          <img src={lab} alt="Engineer testing fresh concrete beside a mixer truck" loading="lazy" className="mt-10 aspect-[3/4] w-full rounded-[2rem] object-cover shadow-soft" />
         </div>
         <div>
           <Eyebrow>Company introduction</Eyebrow>

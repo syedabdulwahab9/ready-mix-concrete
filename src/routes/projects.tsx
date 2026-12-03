@@ -17,7 +17,7 @@ const items = [
   { img: slab, t: "Commercial floor slabs", c: "Commercial", wide: true },
   { img: pour, t: "Residential foundations", c: "Residential" },
   { img: fleet, t: "Our transit mixer fleet", c: "Logistics" },
-  { img: lab, t: "Quality testing lab", c: "Quality", },
+  { img: lab, t: "Quality testing on site", c: "Quality", },
   { img: hero, t: "Batching plant operations", c: "Plant", wide: true },
 ];
 

@@ -30,7 +30,7 @@ function WhyUs() {
         ))}
       </section>
       <section className="container-x grid items-center gap-14 lg:grid-cols-2">
-        <img src={lab} alt="Concrete cube compression test" loading="lazy" className="aspect-[4/3] w-full rounded-[2.5rem] object-cover shadow-lift" />
+        <img src={lab} alt="Engineer testing fresh concrete beside a mixer truck" loading="lazy" className="aspect-[4/3] w-full rounded-[2.5rem] object-cover shadow-lift" />
         <div>
           <Eyebrow>How it works</Eyebrow>
           <h2 className="mt-4 text-4xl font-bold text-primary">Simple from order to pour</h2>
